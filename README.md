@@ -1,2 +1,3 @@
 # SPM-Assignment
-This Assignment uses GitHub for configuration management.
+This Assignment demonstrates configuration management using GitHub.
+
